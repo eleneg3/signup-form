@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Sign-Up Form</title>
+</head>
+<body>
+    <div id="left-side">
+        <img src="./images/halie-west-25xggax4bSA-unsplash.jpg" alt="background-image" class="background-image">
+        <div class="logo-section">
+            <img src="./images/odin-lined.png" alt="odin-project-logo" class="odin-logo">
+            <p id="logo-text">Odin</p>
+        </div>
+    </div>
+    <div id="main-side">
+        <div id="upper-text">
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ut laudantium praesentium voluptates dicta porro temporibus autem distinctio iste nesciunt consectetur aperiam facilis laboriosam, labore maxime rem culpa assumenda harum aliquid.</p>
+        </div>
+        <div id="signup-form">
+            <form id="my-form">
+                <div class="form-group">
+                    <div class="label-input">
+                        <label for="first-name">First Name:</label>
+                        <input type="text" id="first-name" placeholder="Thor" minlength="3" maxlength="20">
+                    </div>
+                    <div class="label-input">
+                        <label for="last-name">Last Name:</label>
+                        <input type="text" id="last-name" placeholder="Odinson" minlength="3" maxlength="20">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <div class="label-input">
+                        <label for="email-field">Email:</label>
+                        <input type="email" id="email-field" placeholder="thor@gmail.com">
+                    </div>
+                    <div class="label-input">
+                        <label for="phone-number">Phone Number</label>
+                        <input id="phone-number" placeholder="123 456 7890" pattern="^(\+\d{1,2}\s)?\(?\d{3}\)?[\s.-]\d{3}[\s.-]\d{4}$" minlength="9" maxlength="12">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <div class="label-input">
+                        <label for="password-field">Password</label>
+                        <input type="password" id="password-field" placeholder="*****">
+                    </div>
+                    <div class="label-input">
+                        <label for="confirm-password-field">Confirm Password</label>
+                        <input type="password" id="confirm-password-field" placeholder="*****">
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div id="login-text">
+            <button type="submit" form="my-form">Create Account</button>
+            <p>Already have an account? <a href="./index.html">Log In</a></p>
+        </div>
+    </div>
+</body>
+</html>
